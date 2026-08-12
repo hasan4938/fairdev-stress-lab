@@ -1,0 +1,9 @@
+{
+  "name": "fairdev-stress-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test src/**/*.test.js"
+  }
+}
